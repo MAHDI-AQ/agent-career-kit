@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "archetype": "healthcare_clinical",
+  "locale": "us",
+  "identity": {
+    "full_name": "Sarah Jenkins, BSN, RN",
+    "preferred_name": "Sarah",
+    "headline": "Critical Care & Emergency Registered Nurse (BSN, RN, CCRN)",
+    "email": "sarah.jenkins@example.com",
+    "phone": "+1-555-0100",
+    "location": "Portland, OR, USA",
+    "links": {
+      "linkedin": "https://linkedin.com/in/sarah-jenkins-rn-example",
+      "license_verification": "https://osbn.oregon.gov/verify-example"
+    }
+  },
+  "summary": "Board-certified Registered Nurse with 6 years of high-acuity ICU and Emergency Department experience in Level I and II trauma centers. Proven track record in rapid triage, sepsis protocol adherence, new-grad preceptorship, and Epic EHR clinical workflows.",
+  "licenses_and_certifications": [
+    {
+      "name": "Registered Nurse (RN) — Oregon Compact License",
+      "issuer": "Oregon State Board of Nursing",
+      "credential_id": "RN-EX-402918",
+      "status": "Active",
+      "expires": "2028-06"
+    },
+    {
+      "name": "CCRN (Adult Critical Care Registered Nurse)",
+      "issuer": "AACN",
+      "status": "Active",
+      "expires": "2027-09"
+    },
+    {
+      "name": "ACLS, BLS & PALS",
+      "issuer": "American Heart Association",
+      "status": "Active",
+      "expires": "2027-04"
+    }
+  ],
+  "work_history": [
+    {
+      "employer": "Cascade Regional Medical Center",
+      "title": "Staff Registered Nurse — Adult ICU & Relief Charge Nurse",
+      "location": "Portland, OR",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "highlights": [
+        "Manage 1:2 high-acuity ICU patient assignments including ventilated, CRRT, and post-cardiac-arrest patients.",
+        "Serve as Relief Charge Nurse for a 24-bed unit, coordinating bed flow, staffing ratios, and rapid-response escalations.",
+        "Co-led a unit sepsis-bundle compliance initiative that improved 1-hour lactate and antibiotic adherence from 78% to 94% over two quarters.",
+        "Precepted 7 newly licensed RNs through 16-week critical care residency rotations."
+      ]
+    },
+    {
+      "employer": "Willamette Valley Community Hospital",
+      "title": "Emergency Department Registered Nurse",
+      "location": "Salem, OR",
+      "start_date": "2020-02",
+      "end_date": "2022-02",
+      "highlights": [
+        "Delivered rapid ESI triage and stabilization in a 38-bed Emergency Department averaging 165 visits per day.",
+        "Supported Epic EHR transition as a department super-user, coaching 25+ clinical staff on medication barcode scanning and trauma documentation."
+      ]
+    }
+  ],
+  "clinical_skills_and_ehr": {
+    "specialties": ["Adult ICU", "Emergency Medicine", "Rapid Response", "Trauma Stabilization"],
+    "ehr_systems": ["Epic (Super-User)", "Cerner"],
+    "equipment_and_procedures": ["Mechanical Ventilation", "CRRT", "Arterial Lines", "Vasoactive Titration", "NIHSS"]
+  },
+  "education": [
+    {
+      "institution": "Pacific Northwest University School of Nursing",
+      "degree": "Bachelor of Science in Nursing (BSN)",
+      "graduation_year": 2019
+    }
+  ],
+  "languages": [
+    {"language": "English", "proficiency": "Native"},
+    {"language": "Spanish", "proficiency": "Conversational (Medical Triage)"}
+  ]
+}

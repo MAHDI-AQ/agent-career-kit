@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "portals": [
+    {
+      "name": "Veridian Ledger Labs (Example)",
+      "ats": "Greenhouse",
+      "url": "https://boards.example.com/veridian",
+      "account_email": "alex.rivera@example.com",
+      "notes": "Greenhouse board; attach TRK-BE A4 PDF and GitHub link."
+    },
+    {
+      "name": "Harbor Observability Inc. (Example)",
+      "ats": "Ashby",
+      "url": "https://jobs.example.com/harbor",
+      "account_email": "alex.rivera@example.com",
+      "notes": "Ashby board; attach TRK-PL A4 PDF and OpenTelemetry highlights."
+    },
+    {
+      "name": "Wellfound",
+      "ats": "Marketplace",
+      "url": "https://wellfound.com",
+      "account_email": "alex.rivera@example.com",
+      "notes": "Filter for Remote, Series A-C, USD 155k+ base."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "portals": [
+    {
+      "name": "Riyadh Logistics Group (Example)",
+      "ats": "SmartRecruiters",
+      "url": "https://careers.example.com/rlg",
+      "account_email": "omar.haddad@example.com",
+      "notes": "Upload English A4 PDF as primary; attach Arabic RTL PDF when bilingual pack requested."
+    },
+    {
+      "name": "Gulf Energy Infrastructure Co. (Example)",
+      "ats": "Workday",
+      "url": "https://careers.example.com/geic",
+      "account_email": "omar.haddad@example.com",
+      "notes": "Workday portal asks for 4-part Arabic name and SOCPA/CPA credential status."
+    },
+    {
+      "name": "Bayt / GulfTalent",
+      "ats": "Regional Board",
+      "url": "https://www.bayt.com",
+      "account_email": "omar.haddad@example.com",
+      "notes": "Keep monthly SAR target and 60-day notice period synced."
+    }
+  ]
+}

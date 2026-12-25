@@ -1,0 +1,136 @@
+#!/usr/bin/env sh
+# Cross-platform pre-commit privacy guard for agent-career-kit
+# Works on Windows (Git Bash), macOS, and Linux using Python 3.10+ stdlib.
+
+set -eu
+
+if command -v python3 >/dev/null 2>&1; then
+  PY_BIN="python3"
+elif command -v python >/dev/null 2>&1; then
+  PY_BIN="python"
+else
+  echo "[privacy-guard] ERROR: Python 3 is required to run pre-commit checks." >&2
+  exit 1
+fi
+
+"$PY_BIN" - <<'PYEOF'
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ALLOWED_PRIVATE = {"private/.gitkeep", "private/README.md"}
+
+EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
+SAFE_EMAIL_DOMAINS = (
+    "@example.com",
+    "@example.org",
+    "@example.net",
+    "@users.noreply.github.com",
+)
+
+# Match common international and North American phone formats
+PHONE_RE = re.compile(
+    r"(?<!\w)(?:\+\d{1,3}[\s.-]?(?:\(?\d{1,4}\)?[\s.-]?){2,4}\d{2,4}|\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4})(?!\w)"
+)
+
+SECRET_PATTERNS = [
+    ("OpenAI/API key", re.compile(r"\bsk-[A-Za-z0-9_-]{20,}\b")),
+    ("GitHub PAT", re.compile(r"\b(?:ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})\b")),
+    ("AWS Access Key", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+    ("Slack Token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b")),
+    ("Google API Key", re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b")),
+    ("Private Key Block", re.compile(r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----")),
+]
+
+
+def is_synthetic_phone(raw: str) -> bool:
+    digits = re.sub(r"\D", "", raw)
+    # US/CA fictional 555-0100..555-0199 range
+    if re.search(r"55501\d{2}$", digits):
+        return True
+    # All-zero subscriber blocks like +966-50-000-0000 or 000-0000
+    if digits.endswith("0000000") or digits.endswith("000000") or digits.endswith("0000"):
+        return True
+    # Sequential placeholder numbers
+    if digits.endswith("1234567") or digits.endswith("0123456"):
+        return True
+    return False
+
+
+def get_staged_files() -> list[str]:
+    out = subprocess.check_output(
+        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR"],
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+    return [line.strip().replace("\\", "/") for line in out.splitlines() if line.strip()]
+
+
+def get_staged_content(path: str) -> bytes:
+    return subprocess.check_output(["git", "show", f":{path}"])
+
+
+def main() -> int:
+    violations: list[str] = []
+    staged = get_staged_files()
+
+    for rel in staged:
+        # 1. Block private/ files
+        if rel.startswith("private/") and rel not in ALLOWED_PRIVATE:
+            violations.append(f"[private-dir] Staged personal file blocked: {rel}")
+            continue
+
+        # 2. Block personal .pdf / .docx outside docs/ and examples/
+        lower = rel.lower()
+        if lower.endswith((".pdf", ".docx")):
+            if not (lower.startswith("docs/") or lower.startswith("examples/")):
+                violations.append(
+                    f"[document-guard] Staged PDF/DOCX outside docs/ or examples/: {rel}"
+                )
+            continue
+
+        # Skip hook self-inspection for regex literals
+        if rel == ".githooks/pre-commit":
+            continue
+
+        raw = get_staged_content(rel)
+        if b"\x00" in raw:
+            continue
+
+        text = raw.decode("utf-8", errors="replace")
+
+        # 3. Check non-example email addresses
+        for match in EMAIL_RE.finditer(text):
+            email = match.group(0).lower()
+            if not any(email.endswith(dom) for dom in SAFE_EMAIL_DOMAINS):
+                violations.append(f"[email-guard] Non-example email in {rel}: {match.group(0)}")
+
+        # 4. Check non-synthetic phone numbers
+        for match in PHONE_RE.finditer(text):
+            candidate = match.group(0)
+            if not is_synthetic_phone(candidate):
+                violations.append(f"[phone-guard] Possible real phone number in {rel}: {candidate}")
+
+        # 5. Check secrets / API keys
+        for label, pattern in SECRET_PATTERNS:
+            if pattern.search(text):
+                violations.append(f"[secret-guard] {label} detected in {rel}")
+
+    if violations:
+        print("\n[agent-career-kit] COMMIT BLOCKED BY PRIVACY GUARD\n", file=sys.stderr)
+        for v in violations:
+            print(f"  - {v}", file=sys.stderr)
+        print(
+            "\nFix or unstage the flagged files before committing. Never bypass with --no-verify.",
+            file=sys.stderr,
+        )
+        return 1
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+PYEOF

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "locale": "global",
+  "archetype": "software_data_ai",
+  "target_roles": [
+    "Senior Backend Engineer",
+    "Staff / Senior Platform Engineer",
+    "Distributed Systems Engineer"
+  ],
+  "schedule_boundaries": {
+    "workweek": "Mon-Fri",
+    "work_mode": "Remote-first",
+    "timezone_overlap": "UTC-5 to UTC+1 (4h core overlap)",
+    "on_call_policy": "Primary rotation no more than 1 week every 6 weeks, with follow-the-sun or comp time"
+  },
+  "compensation": {
+    "currency": "USD",
+    "cadence": "annual",
+    "minimum_base": 155000,
+    "target_base": 180000,
+    "notes": "Open to EOR or full-time remote entity; cash base preferred over speculative illiquid equity."
+  },
+  "cv_preferences": {
+    "paper_size": "A4",
+    "photo_policy": "optional",
+    "include_photo": false,
+    "target_pages": 2,
+    "tracks": [
+      {"code": "TRK-BE", "default_filename_tag": "backend"},
+      {"code": "TRK-PL", "default_filename_tag": "platform"}
+    ],
+    "include_links": ["GitHub", "LinkedIn", "Website"]
+  },
+  "application_safety": {
+    "confirm_before_submit": true,
+    "no_captcha_bypass": true
+  }
+}

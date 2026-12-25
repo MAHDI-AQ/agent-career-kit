@@ -1,0 +1,40 @@
+{
+  "locale_id": "uk_eu",
+  "label": "United Kingdom & European Union",
+  "workweek": {
+    "work_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "weekend_days": ["Sat", "Sun"]
+  },
+  "paper_size": "A4",
+  "text_direction": "ltr",
+  "supported_languages": ["en", "fr", "de", "es", "nl", "it"],
+  "photo_policy": "discouraged",
+  "photo_guidance": "Omit photos in the UK, Ireland, and Netherlands (discouraged for bias prevention). In DACH/France, photos are increasingly optional—follow the user's preference.",
+  "cv_length_norm": {
+    "early_career_pages": 2,
+    "experienced_pages": 2
+  },
+  "compensation": {
+    "default_currencies": ["GBP", "EUR"],
+    "display_cadence": "annual",
+    "note": "UK and EU roles typically quote gross annual salary plus statutory pension/holiday benefits."
+  },
+  "date_format": "MM/YYYY",
+  "legal_and_portal_fields": {
+    "legal_entity_suffixes": ["Ltd", "PLC", "LLP", "GmbH", "AG", "SAS", "S.A.", "B.V."],
+    "work_authorization_prompts": [
+      "Do you have the Right to Work in the UK or EU/EEA country of this role?",
+      "Do you require Skilled Worker / EU Blue Card sponsorship?"
+    ],
+    "notice_period_guidance": "Notice periods in the UK/EU commonly range from 1 to 3 months; always confirm and store the user's exact contractual notice period.",
+    "optional_fields": ["notice_period", "right_to_work", "languages_cefr", "driving_licence"]
+  },
+  "recommended_boards": [
+    "LinkedIn",
+    "Indeed UK / EU",
+    "Reed / Totaljobs (UK)",
+    "NHS Jobs / Civil Service Jobs (UK)",
+    "StepStone / XING (DACH)",
+    "Welcome to the Jungle (FR/EU)"
+  ]
+}

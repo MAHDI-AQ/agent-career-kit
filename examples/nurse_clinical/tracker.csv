@@ -1,0 +1,4 @@
+id,date_added,employer,role,location,work_mode,portal,url,fit_score,status,next_step,notes
+APP-001,2026-04-02,Oregon Health & Science Center (Example),ICU Registered Nurse - Day Shift,Portland OR,On-site,Workday,https://careers.example.com/ohsc/icu-rn-day,5,Interviewing,Prepare clinical scenario examples for panel on Apr 18,3x12h day shift confirmed; 1:2 ratio; Epic EHR
+APP-002,2026-04-05,Columbia River Health System (Example),Rapid Response Team RN,Vancouver WA,On-site,Workday,https://careers.example.com/crhs/rrt-rn,4,Applied,Follow up with nurse recruiter on Apr 16,Requires WA endorsement upon offer
+APP-003,2026-04-09,Metro Acute Care Hospital (Example),ICU Staff Nurse - Rotating,Portland OR,On-site,Workday,https://careers.example.com/metro/icu-rotating,2,Skipped,None,Violates hard boundary: requires rotating nights

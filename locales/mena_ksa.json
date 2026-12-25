@@ -1,0 +1,52 @@
+{
+  "locale_id": "mena_ksa",
+  "label": "MENA & Saudi Arabia (GCC)",
+  "workweek": {
+    "work_days": ["Sun", "Mon", "Tue", "Wed", "Thu"],
+    "weekend_days": ["Fri", "Sat"]
+  },
+  "paper_size": "A4",
+  "text_direction": "ltr_or_rtl",
+  "rtl_support": {
+    "enabled": true,
+    "arabic_cv_supported": true,
+    "bilingual_mode": "separate_en_and_ar_files",
+    "recommended_arabic_fonts": ["IBM Plex Sans Arabic", "Cairo", "Noto Sans Arabic"]
+  },
+  "supported_languages": ["en", "ar"],
+  "photo_policy": "optional",
+  "photo_guidance": "Professional headshots are optional in MENA/GCC; include only if the user prefers or a specific regional employer requests one.",
+  "cv_length_norm": {
+    "early_career_pages": 1,
+    "experienced_pages": 2
+  },
+  "compensation": {
+    "default_currencies": ["SAR", "AED", "QAR", "KWD"],
+    "display_cadence": "monthly",
+    "note": "GCC compensation is most commonly quoted as monthly total package (basic + housing + transport allowances)."
+  },
+  "date_format": "MMM YYYY",
+  "legal_and_portal_fields": {
+    "legal_entity_suffixes": ["Co.", "LLC", "CJSC", "PJSC", "Holding", "Group"],
+    "work_authorization_prompts": [
+      "Nationality / GCC residency or transferable Iqama status (if applicable)",
+      "Preferred city or willingness to relocate within KSA / UAE / GCC"
+    ],
+    "optional_fields": [
+      "arabic_full_name_4_part",
+      "national_portal_registration",
+      "notice_period",
+      "languages",
+      "transferable_residency"
+    ],
+    "national_portal_notes": "Some regional portals (e.g., Jadarat, Taqat, major semi-government portals) request a 4-part Arabic name, Hijri/Gregorian dates, or national accreditation numbers (e.g., SOCPA, SCFHS, SCE)."
+  },
+  "recommended_boards": [
+    "LinkedIn",
+    "Bayt.com",
+    "GulfTalent",
+    "Jadarat / Taqat (KSA National Portals)",
+    "Naukrigulf",
+    "Direct Employer Portals (Workday / SmartRecruiters / SAP SuccessFactors)"
+  ]
+}

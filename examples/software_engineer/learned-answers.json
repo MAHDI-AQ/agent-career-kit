@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "answers": [
+    {
+      "topic": "remote_work_auth",
+      "question_pattern": "Where are you authorized to work and are you open to EOR?",
+      "answer": "Authorized to work in Canada and the EU without sponsorship; open to Employer of Record (EOR) or international contractor engagements for remote roles."
+    },
+    {
+      "topic": "github_and_portfolio",
+      "question_pattern": "Share your GitHub or technical portfolio.",
+      "answer": "https://github.com/alex-rivera-example and https://alex-rivera.example.com"
+    },
+    {
+      "topic": "salary_expectation",
+      "question_pattern": "What is your target annual base salary?",
+      "answer": "Targeting USD 165,000 - 185,000 base depending on total benefits and remote entity setup."
+    },
+    {
+      "topic": "notice_period",
+      "question_pattern": "What is your notice period?",
+      "answer": "4 weeks notice."
+    }
+  ]
+}

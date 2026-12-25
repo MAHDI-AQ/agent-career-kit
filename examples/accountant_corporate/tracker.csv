@@ -1,0 +1,4 @@
+id,date_added,employer,role,location,work_mode,portal,url,fit_score,status,next_step,notes
+APP-001,2026-04-03,Riyadh Logistics Group (Example),Financial Controller - IFRS & SAP,Riyadh KSA,Hybrid,SmartRecruiters,https://careers.example.com/rlg/controller,5,Interviewing,Prepare IFRS 16 lease consolidation case for CFO call,Sun-Thu workweek; SAP S/4HANA live; bilingual EN/AR CV sent
+APP-002,2026-04-07,Gulf Energy Infrastructure Co. (Example),Head of Financial Reporting,Riyadh KSA,On-site,Workday,https://careers.example.com/geic/head-reporting,4,Applied,Follow up after 10 business days,Requires 60-day notice confirmation
+APP-003,2026-04-10,Regional Audit Partners (Example),External Audit Manager,Riyadh KSA,On-site,LinkedIn,https://careers.example.com/rap/audit-mgr,2,Skipped,None,Exceeds 15% travel and busy-season hour boundaries

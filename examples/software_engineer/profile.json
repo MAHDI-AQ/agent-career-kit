@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "archetype": "software_data_ai",
+  "locale": "global",
+  "identity": {
+    "full_name": "Alex Rivera",
+    "preferred_name": "Alex",
+    "headline": "Senior Backend & Platform Engineer (Go, Python, PostgreSQL, Kubernetes)",
+    "email": "alex.rivera@example.com",
+    "phone": "+1-555-0142",
+    "location": "Remote (UTC-5 to UTC+1)",
+    "links": {
+      "github": "https://github.com/alex-rivera-example",
+      "linkedin": "https://linkedin.com/in/alex-rivera-dev-example",
+      "website": "https://alex-rivera.example.com"
+    }
+  },
+  "summary": "Backend and platform engineer with 7 years of experience designing high-throughput APIs, event pipelines, and resilient cloud infrastructure. Track record of cutting p99 latencies, simplifying on-call toil, and mentoring distributed teams.",
+  "cv_tracks": [
+    {
+      "track_code": "TRK-BE",
+      "label": "Backend & Distributed Systems",
+      "emphasis": ["Go & Python microservices", "PostgreSQL query optimization", "Event-driven billing pipelines"]
+    },
+    {
+      "track_code": "TRK-PL",
+      "label": "Platform & Reliability Engineering",
+      "emphasis": ["Kubernetes & Terraform", "Observability (OpenTelemetry)", "Incident reduction & SLOs"]
+    }
+  ],
+  "work_history": [
+    {
+      "employer": "Northstar Cloud Payments (Example)",
+      "title": "Senior Backend Engineer",
+      "location": "Remote",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "highlights": [
+        "Architected an idempotent ledger ingestion service in Go and PostgreSQL processing 4,200 transactions/sec with 99.99% availability.",
+        "Reduced checkout API p99 latency from 410ms to 115ms by eliminating N+1 queries and introducing read-through Redis caching.",
+        "Rolled out OpenTelemetry tracing and SLO burn-rate alerts across 18 services, cutting out-of-hours pages by 52%."
+      ]
+    },
+    {
+      "employer": "Meridian Data Systems (Example)",
+      "title": "Software Engineer — Platform",
+      "location": "Toronto, Canada (Hybrid)",
+      "start_date": "2019-06",
+      "end_date": "2022-04",
+      "highlights": [
+        "Migrated 30+ Python and Node services onto multi-AZ Kubernetes clusters managed with Terraform and GitHub Actions.",
+        "Automated ephemeral preview environments for pull requests, cutting staging wait times from 3 hours to 8 minutes."
+      ]
+    }
+  ],
+  "selected_projects": [
+    {
+      "name": "pg-queue-lite (Open Source Example)",
+      "url": "https://github.com/alex-rivera-example/pg-queue-lite",
+      "description": "Zero-dependency transactional job queue built on PostgreSQL SKIP LOCKED with Go and Python clients."
+    }
+  ],
+  "technical_skills": {
+    "languages": ["Go", "Python", "SQL", "TypeScript"],
+    "datastores": ["PostgreSQL", "Redis", "Kafka"],
+    "infrastructure": ["Kubernetes", "Docker", "Terraform", "AWS", "OpenTelemetry", "GitHub Actions"]
+  },
+  "education": [
+    {
+      "institution": "Great Lakes Institute of Technology (Example)",
+      "degree": "B.Sc. in Computer Science",
+      "graduation_year": 2019
+    }
+  ],
+  "languages": [
+    {"language": "English", "proficiency": "Native"},
+    {"language": "Spanish", "proficiency": "Professional Working"}
+  ]
+}

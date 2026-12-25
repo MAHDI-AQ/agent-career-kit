@@ -1,0 +1,116 @@
+/* Theme: editorial-creative — Editorial serif/sans pairing with warm accent for design, comms, media, and teaching */
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans Arabic", "Cairo", sans-serif;
+  font-size: 9.6pt;
+  line-height: 1.48;
+  color: #27272a;
+}
+
+.cv-header {
+  padding-bottom: 12pt;
+  margin-bottom: 14pt;
+  border-bottom: 1pt solid #d4d4d8;
+}
+
+.cv-name {
+  margin: 0 0 3pt 0;
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", "Noto Naskh Arabic", serif;
+  font-size: 22pt;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.cv-headline {
+  margin: 0 0 7pt 0;
+  font-size: 10.5pt;
+  font-weight: 500;
+  color: #9a3412;
+}
+
+.cv-contact {
+  font-size: 8.6pt;
+  color: #52525b;
+}
+
+.cv-contact a {
+  color: #9a3412;
+  text-decoration: none;
+}
+
+.cv-photo {
+  border-radius: 50%;
+  border: 1.5pt solid #fed7aa;
+}
+
+.cv-section {
+  margin-bottom: 12pt;
+}
+
+.cv-section-title {
+  margin: 0 0 6pt 0;
+  padding-inline-start: 7pt;
+  border-inline-start: 2.5pt solid #9a3412;
+  font-family: Georgia, "Palatino Linotype", "Noto Naskh Arabic", serif;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.cv-summary {
+  margin: 0;
+  color: #3f3f46;
+}
+
+.cv-entry {
+  margin-bottom: 9pt;
+}
+
+.cv-entry-title {
+  margin: 0;
+  font-size: 10pt;
+  font-weight: 700;
+  color: #18181b;
+}
+
+.cv-entry-org {
+  font-weight: 400;
+  color: #52525b;
+}
+
+.cv-entry-meta {
+  font-size: 8.5pt;
+  color: #71717a;
+}
+
+.cv-entry-sub {
+  margin: 1pt 0 3pt 0;
+  font-size: 8.8pt;
+  color: #71717a;
+}
+
+.cv-entry-bullets {
+  margin: 3pt 0 0 0;
+}
+
+.cv-entry-bullets li {
+  margin-bottom: 2.5pt;
+}
+
+.cv-skill-row {
+  margin: 0 0 3.5pt 0;
+}
+
+.cv-skill-label {
+  font-weight: 700;
+  color: #9a3412;
+}
+
+.cv-inline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-inline-list li {
+  margin-bottom: 3pt;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <style>
+    @page {
+      size: {{PAPER_SIZE}};
+      margin: {{PAGE_MARGIN}};
+    }
+    /* Base print & ATS-safe single-column reset */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .cv-page {
+      width: 100%;
+      max-width: {{MAX_WIDTH}};
+      margin: 0 auto;
+    }
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16pt;
+    }
+    .cv-header-main {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .cv-photo {
+      flex: 0 0 auto;
+      width: 64pt;
+      height: 64pt;
+      object-fit: cover;
+      border-radius: 4pt;
+    }
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4pt 10pt;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .cv-entry {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .cv-section {
+      break-inside: auto;
+    }
+    .cv-section-title {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .cv-entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+    .cv-entry-meta {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    [dir="rtl"] .cv-entry-bullets {
+      padding-left: 0;
+      padding-right: 14pt;
+    }
+    [dir="ltr"] .cv-entry-bullets {
+      padding-left: 14pt;
+      padding-right: 0;
+    }
+    @media print {
+      body {
+        margin: 0;
+      }
+      .cv-page {
+        max-width: none;
+      }
+      a {
+        text-decoration: none;
+      }
+    }
+  </style>
+  <style>
+{{THEME_CSS}}
+  </style>
+</head>
+<body class="theme-{{THEME_NAME}}">
+  <div class="cv-page">
+    <header class="cv-header">
+      <div class="cv-header-main">
+        <h1 class="cv-name">{{FULL_NAME}}</h1>
+        {{HEADLINE_HTML}}
+        {{CONTACT_HTML}}
+      </div>
+      {{PHOTO_HTML}}
+    </header>
+    <main class="cv-main">
+{{SECTIONS_HTML}}
+    </main>
+  </div>
+</body>
+</html>

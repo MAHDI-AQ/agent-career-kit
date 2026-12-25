@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "answers": [
+    {
+      "topic": "work_authorization_us",
+      "question_pattern": "Are you legally authorized to work in the United States?",
+      "answer": "Yes, authorized to work in the United States without sponsorship."
+    },
+    {
+      "topic": "compact_license",
+      "question_pattern": "Do you hold an active RN license in Oregon or Washington?",
+      "answer": "Yes, active Oregon RN Compact License (RN-EX-402918) in good standing, eligible for Washington endorsement."
+    },
+    {
+      "topic": "shift_availability",
+      "question_pattern": "What shift schedules are you available to work?",
+      "answer": "Available for 3x12-hour day shifts (07:00-19:30) with up to one weekend rotation per month. Not available for night or rotating shifts."
+    },
+    {
+      "topic": "notice_period",
+      "question_pattern": "When is your earliest available start date?",
+      "answer": "Available to start with 3 weeks notice to ensure a smooth handover on my current ICU unit."
+    },
+    {
+      "topic": "ehr_experience",
+      "question_pattern": "Which Electronic Health Record (EHR) systems have you used?",
+      "answer": "4+ years with Epic (including department super-user training) and 2 years with Cerner."
+    }
+  ]
+}

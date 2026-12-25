@@ -1,0 +1,510 @@
+{
+  "schema_version": "1.0",
+  "archetypes": {
+    "healthcare_clinical": {
+      "label": "Healthcare, Nursing & Clinical Practice",
+      "example_roles": [
+        "Registered Nurse (RN)",
+        "ICU / Emergency Nurse",
+        "Physical Therapist",
+        "Clinical Pharmacist",
+        "Medical Assistant",
+        "Nurse Practitioner"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "State/National License Verification URL",
+        "NPI / Professional Registry Profile"
+      ],
+      "suppress_links": [
+        "GitHub",
+        "GitLab",
+        "Dribbble",
+        "Behance",
+        "Personal Coding Blog"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "licenses_and_certifications",
+        "clinical_specialties",
+        "work_history",
+        "education",
+        "ehr_systems"
+      ],
+      "experience_buckets": [
+        "Direct Patient Care",
+        "Clinical Rotations & Preceptorship",
+        "Charge / Shift Leadership",
+        "Quality & Patient Safety Initiatives"
+      ],
+      "boundary_prompt": "What clinical boundaries matter most to you — shift length (8h/10h/12h), day vs. night shifts, weekend rotation, on-call limits, nurse-to-patient ratios, or commute radius?",
+      "achievement_prompt": "Think about patient safety wins, unit metrics (falls, CLABSI/CAUTI, throughput, HCAHPS), precepting new grads, or EHR rollouts you supported.",
+      "schedule_prompts": [
+        "Preferred shift pattern (3x12h, 4x10h, 5x8h, PRN/per diem)",
+        "Day, evening, night, or rotating shifts",
+        "Weekend and holiday rotation limits",
+        "On-call or travel assignment openness"
+      ],
+      "recommended_boards": [
+        "Employer Hospital Career Portals (Workday / Taleo)",
+        "Indeed",
+        "LinkedIn",
+        "Vivian Health",
+        "Nurse.com",
+        "NHS Jobs / Regional Health Authorities"
+      ],
+      "cv_defaults": {
+        "theme": "classic_clean",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 6,
+        "section_order": [
+          "summary",
+          "licenses_and_certifications",
+          "clinical_experience",
+          "clinical_skills_and_ehr",
+          "education"
+        ]
+      }
+    },
+    "finance_legal_corporate": {
+      "label": "Finance, Accounting, Legal & Corporate Operations",
+      "example_roles": [
+        "Senior Accountant / CPA",
+        "Financial Analyst (FP&A)",
+        "Internal Auditor",
+        "Corporate Counsel / Paralegal",
+        "Compliance Officer",
+        "HR Business Partner"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "Professional Credential Registry (CPA / CFA / Bar / ACCA)"
+      ],
+      "suppress_links": [
+        "GitHub",
+        "Dribbble",
+        "Behance",
+        "SoundCloud"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "professional_designations",
+        "work_history",
+        "erp_and_reporting_tools",
+        "education",
+        "languages"
+      ],
+      "experience_buckets": [
+        "Financial Reporting & Close",
+        "Audit, Risk & Compliance",
+        "Budgeting, Forecasting & Advisory",
+        "Stakeholder & Board Reporting"
+      ],
+      "boundary_prompt": "What are your non-negotiables around quarter-end / busy-season hours, hybrid vs. in-office days, travel percentage, ERP stack, or minimum compensation?",
+      "achievement_prompt": "Highlight close-cycle reductions, audit findings resolved cleanly, cost savings, forecast accuracy, deal/matter volume, or policy/control improvements.",
+      "schedule_prompts": [
+        "In-office, hybrid days per week, or remote preference",
+        "Tolerance for month-end / quarter-end / tax-season overtime",
+        "Travel expectations for client audits or regional offices",
+        "Notice period and earliest start date"
+      ],
+      "recommended_boards": [
+        "LinkedIn",
+        "Employer Corporate Portals (Workday / SmartRecruiters)",
+        "eFinancialCareers",
+        "Robert Half / Specialist Recruiters",
+        "Indeed",
+        "Bayt / GulfTalent (MENA)"
+      ],
+      "cv_defaults": {
+        "theme": "executive_serif",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 7,
+        "section_order": [
+          "summary",
+          "professional_designations",
+          "experience",
+          "technical_and_erp_skills",
+          "education",
+          "languages"
+        ]
+      }
+    },
+    "sales_marketing_growth": {
+      "label": "Sales, Marketing, Communications & Growth",
+      "example_roles": [
+        "Account Executive",
+        "Customer Success Manager",
+        "Performance Marketing Manager",
+        "Brand & Communications Lead",
+        "Business Development Manager",
+        "Product Marketing Manager"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "Campaign Portfolio / Case Studies",
+        "Published Articles or Press Clips"
+      ],
+      "suppress_links": [
+        "GitHub",
+        "GitLab",
+        "Google Scholar"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "quota_or_growth_metrics",
+        "work_history",
+        "tools_and_channels",
+        "education"
+      ],
+      "experience_buckets": [
+        "Revenue & Pipeline Ownership",
+        "Campaigns & Demand Generation",
+        "Client Retention & Expansion",
+        "Partnerships & Go-To-Market"
+      ],
+      "boundary_prompt": "What boundaries matter for your next role — base-to-commission split (OTE), territory/travel limits, B2B vs. B2C motion, or remote/hybrid setup?",
+      "achievement_prompt": "Share quota attainment %, ARR/revenue influenced, conversion lift, CAC/ROAS improvements, retention/NRR numbers, or flagship launches.",
+      "schedule_prompts": [
+        "Base salary floor vs. OTE / commission structure",
+        "Regional or international travel comfort",
+        "Time-zone coverage expectations",
+        "Hybrid vs. field vs. remote preference"
+      ],
+      "recommended_boards": [
+        "LinkedIn",
+        "Wellfound",
+        "Otta / Welcome to the Jungle",
+        "Built In",
+        "Indeed",
+        "Direct Company Careers Pages"
+      ],
+      "cv_defaults": {
+        "theme": "modern_accent",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 6,
+        "section_order": [
+          "summary",
+          "core_metrics_highlights",
+          "experience",
+          "skills_and_platforms",
+          "education"
+        ]
+      }
+    },
+    "creative_design_media": {
+      "label": "Creative, Design, Architecture & Media",
+      "example_roles": [
+        "Product / UX Designer",
+        "Graphic & Brand Designer",
+        "Video Producer / Editor",
+        "Copywriter / Content Strategist",
+        "Interior / Architectural Designer",
+        "Art Director"
+      ],
+      "ask_links": [
+        "Portfolio Website",
+        "Behance / Dribbble / Vimeo",
+        "LinkedIn"
+      ],
+      "suppress_links": [
+        "GitHub",
+        "Google Scholar",
+        "License Registry"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "portfolio_highlights",
+        "work_history",
+        "creative_tools",
+        "education"
+      ],
+      "experience_buckets": [
+        "In-House Design & Brand",
+        "Agency & Client Delivery",
+        "Freelance & Commissioned Work",
+        "Awards, Exhibitions & Publications"
+      ],
+      "boundary_prompt": "What creative and work boundaries do you want to protect — studio vs. in-house, freelance/full-time preference, unpaid design tests, or remote/hybrid days?",
+      "achievement_prompt": "Point to shipped campaigns, redesign outcomes, usability improvements, audience growth, client retention, or awards — tied directly to portfolio pieces.",
+      "schedule_prompts": [
+        "Full-time, contract, or freelance retainer openness",
+        "In-studio, hybrid, or remote preference",
+        "Comfort with live shoots, travel, or event deadlines",
+        "Timezone overlap limits"
+      ],
+      "recommended_boards": [
+        "LinkedIn",
+        "Dribbble Jobs",
+        "Behance JobList",
+        "Working Not Working",
+        "Creativepool",
+        "Direct Studio & Brand Pages"
+      ],
+      "cv_defaults": {
+        "theme": "editorial_minimal",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 7,
+        "section_order": [
+          "summary",
+          "selected_work_and_portfolio",
+          "experience",
+          "tools_and_craft",
+          "education"
+        ]
+      }
+    },
+    "operations_industrial_engineering": {
+      "label": "Operations, Supply Chain, Trades & Industrial Engineering",
+      "example_roles": [
+        "Supply Chain / Logistics Manager",
+        "Mechanical / Civil / Electrical Engineer",
+        "Plant / Operations Supervisor",
+        "Quality Assurance / HSE Specialist",
+        "Project Manager (Construction / Energy)",
+        "Field Service Technician"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "Professional Engineering / Safety License (PE, PMP, NEBOSH, OSHA)"
+      ],
+      "suppress_links": [
+        "GitHub",
+        "Dribbble",
+        "Behance"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "certifications_and_safety",
+        "work_history",
+        "systems_and_equipment",
+        "education"
+      ],
+      "experience_buckets": [
+        "Site & Plant Operations",
+        "Supply Chain, Procurement & Logistics",
+        "Engineering Design & Commissioning",
+        "Safety (HSE), Quality & Continuous Improvement"
+      ],
+      "boundary_prompt": "What on-site and lifestyle boundaries are essential — site location, rotational/FIFO schedules, shift work, physical/travel requirements, or safety standards?",
+      "achievement_prompt": "Share uptime gains, scrap/defect reductions, on-time delivery %, cost savings, safety incident-free hours, or projects delivered on schedule and budget.",
+      "schedule_prompts": [
+        "On-site, rotational/FIFO, field travel, or hybrid office",
+        "Shift schedule and weekend/shutdown coverage",
+        "Driver license or site-clearance readiness",
+        "Relocation openness"
+      ],
+      "recommended_boards": [
+        "Indeed",
+        "LinkedIn",
+        "Employer Industrial & Energy Portals",
+        "Rigzone / EnergyJobline",
+        "Engineering.com",
+        "Regional Staffing Agencies"
+      ],
+      "cv_defaults": {
+        "theme": "classic_clean",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 6,
+        "section_order": [
+          "summary",
+          "certifications_and_licenses",
+          "experience",
+          "technical_systems_and_methods",
+          "education"
+        ]
+      }
+    },
+    "education_academia_nonprofit": {
+      "label": "Education, Academia, Research & Nonprofit",
+      "example_roles": [
+        "K-12 Teacher / Curriculum Lead",
+        "University Lecturer / Postdoctoral Researcher",
+        "Instructional Designer",
+        "Program Manager (NGO / Foundation)",
+        "Grant Writer / Fundraising Lead",
+        "School Counselor / Social Worker"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "ORCID / Google Scholar (for research/academia)",
+        "Teaching Portfolio or Institutional Profile"
+      ],
+      "suppress_links": [
+        "GitHub (unless computational research)",
+        "Dribbble",
+        "Behance"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "credentials_and_clearances",
+        "work_history",
+        "publications_or_programs",
+        "education"
+      ],
+      "experience_buckets": [
+        "Teaching, Curriculum & Student Outcomes",
+        "Research, Publications & Grants",
+        "Program Delivery & Community Impact",
+        "Leadership, Committees & Service"
+      ],
+      "boundary_prompt": "What boundaries matter most — academic calendar alignment, grade levels or subject areas, grant-funded vs. permanent contracts, campus location, or mission alignment?",
+      "achievement_prompt": "Highlight student outcomes, curriculum launches, grants awarded, peer-reviewed publications, beneficiaries served, or volunteer/donor growth.",
+      "schedule_prompts": [
+        "Academic-year vs. year-round schedule",
+        "In-person campus, hybrid, or remote",
+        "Contract length / tenure-track / grant-funded preferences",
+        "Background check or teaching-license jurisdiction"
+      ],
+      "recommended_boards": [
+        "HigherEdJobs",
+        "Chronicle of Higher Education",
+        "Idealist",
+        "ReliefWeb",
+        "TES / SchoolSpring",
+        "LinkedIn"
+      ],
+      "cv_defaults": {
+        "theme": "academic_structured",
+        "target_pages_junior": 2,
+        "target_pages_senior": 3,
+        "senior_years_threshold": 5,
+        "section_order": [
+          "summary",
+          "education",
+          "credentials_and_clearances",
+          "teaching_or_program_experience",
+          "publications_grants_and_service"
+        ]
+      }
+    },
+    "early_career_generalist": {
+      "label": "Early Career, Students, Career Changers & Generalists",
+      "example_roles": [
+        "Recent Graduate / Management Trainee",
+        "Administrative & Operations Coordinator",
+        "Customer Support Specialist",
+        "Project Coordinator",
+        "Retail / Hospitality Shift Lead",
+        "Career Switcher (Cross-Functional)"
+      ],
+      "ask_links": [
+        "LinkedIn",
+        "Optional Portfolio or Project Showcase"
+      ],
+      "suppress_links": [
+        "GitHub (unless applying to coding roles)",
+        "Google Scholar",
+        "License Registry (unless applicable)"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "education_and_coursework",
+        "transferable_experience",
+        "skills_and_languages",
+        "availability"
+      ],
+      "experience_buckets": [
+        "Internships & Part-Time Roles",
+        "Campus, Volunteer & Community Leadership",
+        "Academic & Self-Directed Projects",
+        "Transferable Customer or Operations Work"
+      ],
+      "boundary_prompt": "What matters most as you take your next step — mentorship and training, realistic commute, schedule around classes/family, minimum hourly or monthly pay, or avoiding unpaid internships?",
+      "achievement_prompt": "Don't overlook part-time jobs, volunteering, or class projects: reliability, customer praise, organizing events, training new teammates, or solving recurring problems all count.",
+      "schedule_prompts": [
+        "Full-time, part-time, internship, or graduate-scheme target",
+        "Start date or graduation date",
+        "Commute radius and shift availability",
+        "In-person mentorship vs. remote preference"
+      ],
+      "recommended_boards": [
+        "Indeed",
+        "LinkedIn",
+        "Handshake (Students & Grads)",
+        "Local Employer Careers Pages",
+        "Gradcracker / Regional Graduate Portals"
+      ],
+      "cv_defaults": {
+        "theme": "classic_clean",
+        "target_pages_junior": 1,
+        "target_pages_senior": 1,
+        "senior_years_threshold": 5,
+        "section_order": [
+          "summary",
+          "education",
+          "experience_and_projects",
+          "skills_and_languages",
+          "activities_and_certifications"
+        ]
+      }
+    },
+    "software_data_ai": {
+      "label": "Software, Data, Cloud & AI Engineering",
+      "example_roles": [
+        "Software Engineer (Backend / Frontend / Full-Stack)",
+        "Data Analyst / Data Engineer",
+        "Machine Learning / AI Engineer",
+        "DevOps / Site Reliability Engineer",
+        "Security Engineer",
+        "Technical Product Manager"
+      ],
+      "ask_links": [
+        "GitHub",
+        "LinkedIn",
+        "Personal Site / Technical Portfolio"
+      ],
+      "suppress_links": [
+        "NPI Registry",
+        "Behance"
+      ],
+      "required_profile_blocks": [
+        "contact",
+        "work_history",
+        "technical_skills",
+        "selected_projects",
+        "education"
+      ],
+      "experience_buckets": [
+        "Production Systems & Architecture",
+        "Data, ML & Analytics Delivery",
+        "Open-Source & Independent Projects",
+        "Technical Leadership & Reliability"
+      ],
+      "boundary_prompt": "What engineering boundaries matter most — remote/hybrid policy, on-call rotation load, primary languages/domains, company stage, or compensation band?",
+      "achievement_prompt": "Quantify latency/throughput improvements, reliability/uptime gains, cost reductions, user adoption, migration scale, or shipped features with clear ownership.",
+      "schedule_prompts": [
+        "Remote, hybrid, or on-site preference",
+        "Timezone overlap and on-call tolerance",
+        "Employment type (FTE, contract, consulting)",
+        "Work authorization / sponsorship requirements"
+      ],
+      "recommended_boards": [
+        "Greenhouse / Ashby / Lever Direct Boards",
+        "LinkedIn",
+        "Wellfound",
+        "Otta / Welcome to the Jungle",
+        "Hacker News Who Is Hiring",
+        "Levels.fyi Jobs"
+      ],
+      "cv_defaults": {
+        "theme": "modern_technical",
+        "target_pages_junior": 1,
+        "target_pages_senior": 2,
+        "senior_years_threshold": 7,
+        "section_order": [
+          "summary",
+          "experience",
+          "selected_projects",
+          "technical_skills",
+          "education"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "answers": [
+    {
+      "topic": "notice_period",
+      "question_pattern": "What is your current notice period?",
+      "answer": "60 calendar days per Saudi Labor Law contract."
+    },
+    {
+      "topic": "ifrs_sap",
+      "question_pattern": "Describe your hands-on experience with IFRS reporting and SAP.",
+      "answer": "8 years in IFRS statutory reporting (including IFRS 15, 16, and 9) and 4+ years owning multi-entity consolidation and close automation in SAP S/4HANA FI/CO."
+    },
+    {
+      "topic": "expected_salary_sar",
+      "question_pattern": "What is your expected monthly total compensation in SAR?",
+      "answer": "SAR 38,000 - 42,000 monthly total package, depending on bonus structure and medical/education benefits."
+    },
+    {
+      "topic": "bilingual_reporting",
+      "question_pattern": "Can you prepare board packs in both Arabic and English?",
+      "answer": "Yes, native Arabic and fluent business English; regularly present bilingual Audit Committee and CFO financial packs."
+    }
+  ]
+}

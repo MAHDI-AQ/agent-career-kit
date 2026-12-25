@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "trust_tier": "tier_1_user_verified",
+  "archetype": "finance_legal_corporate",
+  "locale": "mena_ksa",
+  "identity": {
+    "full_name": "Omar Haddad, CPA",
+    "arabic_full_name_4_part": "عمر خالد منصور حداد",
+    "preferred_name": "Omar",
+    "headline": "Senior Financial Accounting & IFRS Reporting Manager (CPA, SOCPA Fellow)",
+    "email": "omar.haddad@example.com",
+    "phone": "+966-50-000-0000",
+    "location": "Riyadh, Saudi Arabia",
+    "links": {
+      "linkedin": "https://linkedin.com/in/omar-haddad-cpa-example"
+    }
+  },
+  "summary": "Bilingual (Arabic/English) CPA with 8 years of experience leading IFRS statutory reporting, month-end close automation, and SAP S/4HANA finance operations for multi-entity industrial and holding groups across KSA and the GCC.",
+  "professional_designations": [
+    {
+      "name": "Certified Public Accountant (CPA)",
+      "issuer": "AICPA",
+      "status": "Active"
+    },
+    {
+      "name": "SOCPA Fellowship Candidate — Zakat & VAT Track",
+      "issuer": "Saudi Organization for Chartered and Professional Accountants",
+      "status": "In Progress"
+    }
+  ],
+  "work_history": [
+    {
+      "employer": "Al-Noor Industrial Holding Co. (Example)",
+      "title": "Senior Accounting & Financial Reporting Manager",
+      "location": "Riyadh, Saudi Arabia",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "highlights": [
+        "Lead monthly and quarterly IFRS consolidation across 6 operating subsidiaries with SAR 1.4B combined annual revenue.",
+        "Cut group month-end close cycle from 11 working days to 5 working days by redesigning SAP S/4HANA intercompany reconciliations.",
+        "Managed Big 4 external audit and ZATCA VAT/Zakat filings with zero material audit adjustments for 3 consecutive fiscal years.",
+        "Mentored a team of 8 senior and staff accountants across AP, AR, GL, and fixed assets."
+      ]
+    },
+    {
+      "employer": "Crescent Advisory & Assurance LLP (Example)",
+      "title": "Senior Assurance Associate",
+      "location": "Jeddah, Saudi Arabia",
+      "start_date": "2018-09",
+      "end_date": "2021-12",
+      "highlights": [
+        "Executed IFRS statutory audits for manufacturing, logistics, and retail clients across KSA.",
+        "Prepared IFRS 15 revenue recognition and IFRS 16 lease accounting technical memos for client CFOs."
+      ]
+    }
+  ],
+  "technical_and_erp_skills": {
+    "standards": ["IFRS (Full)", "IFRS 15 / 16 / 9", "ZATCA VAT & Zakat Compliance", "Internal Controls (COSO)"],
+    "erp_systems": ["SAP S/4HANA (FI/CO)", "Oracle Fusion Financials", "Power BI", "Advanced Excel / Power Query"]
+  },
+  "education": [
+    {
+      "institution": "King Fahd University of Business & Finance (Example)",
+      "degree": "Bachelor of Science in Accounting",
+      "graduation_year": 2018
+    }
+  ],
+  "languages": [
+    {"language": "Arabic", "proficiency": "Native"},
+    {"language": "English", "proficiency": "Fluent (Business & Technical IFRS)"}
+  ]
+}

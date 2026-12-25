@@ -1,0 +1,4 @@
+id,date_added,employer,role,location,work_mode,portal,url,fit_score,status,next_step,notes
+APP-001,2026-04-04,Veridian Ledger Labs (Example),Senior Backend Engineer (Go),Remote (Global),Remote,Greenhouse,https://boards.example.com/veridian/backend-go,5,Interviewing,Complete system design prep for Apr 21,Used TRK-BE track; matches ledger & Postgres background
+APP-002,2026-04-06,Harbor Observability Inc. (Example),Senior Platform Engineer,Remote (Americas/EU),Remote,Ashby,https://jobs.example.com/harbor/platform-eng,5,Applied,Wait for hiring manager screen,Used TRK-PL track; OpenTelemetry & Terraform match
+APP-003,2026-04-11,Legacy Bank Corp (Example),Backend Developer,On-site 5 days,On-site,Workday,https://careers.example.com/legacybank/be,1,Skipped,None,Violates remote-first hard boundary

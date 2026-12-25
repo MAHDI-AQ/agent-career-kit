@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "portals": [
+    {
+      "name": "Oregon Health & Science Center Careers (Example)",
+      "ats": "Workday",
+      "url": "https://careers.example.com/ohsc",
+      "account_email": "sarah.jenkins@example.com",
+      "notes": "Hospital Workday portal; upload 2-page US Letter PDF without headshot."
+    },
+    {
+      "name": "Columbia River Health System (Example)",
+      "ats": "Workday",
+      "url": "https://careers.example.com/crhs",
+      "account_email": "sarah.jenkins@example.com",
+      "notes": "Include CCRN and AHA ACLS/BLS expiration dates in certification block."
+    },
+    {
+      "name": "Vivian Health",
+      "ats": "Marketplace",
+      "url": "https://www.vivian.com",
+      "account_email": "sarah.jenkins@example.com",
+      "notes": "Filter strictly for Staff RN, Day Shift, Permanent."
+    }
+  ]
+}

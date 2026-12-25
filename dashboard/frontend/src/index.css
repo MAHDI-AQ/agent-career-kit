@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f5f2eb;
+  --bg-surface: #fcfaf5;
+  --bg-sunken: #ece7dc;
+  --bg-hover: #f0ebe0;
+  --border-hairline: #ddd6c7;
+  --border-strong: #c4bba8;
+  --ink-primary: #14181e;
+  --ink-secondary: #47505c;
+  --ink-muted: #656e7b;
+  --accent-teal: #0f766e;
+  --accent-teal-soft: #e2f2ef;
+  --accent-vermilion: #c83e23;
+  --accent-vermilion-chart: #e44a2c;
+  --accent-vermilion-soft: #fbe9e4;
+  --accent-amber: #a15507;
+  --accent-amber-chart: #d97706;
+  --accent-amber-soft: #fbf0da;
+  --accent-slate: #475569;
+  --accent-slate-soft: #e8ecef;
+  --accent-ghost: #7a6348;
+  --accent-ghost-soft: #efebe2;
+  --accent-ghost-border: #d7cebe;
+  --chart-grid: #e3ddd0;
+  --focus-ring: #0f766e;
+}
+
+.dark {
+  --bg-canvas: #11151b;
+  --bg-surface: #181e27;
+  --bg-sunken: #131820;
+  --bg-hover: #212936;
+  --border-hairline: #283140;
+  --border-strong: #39465a;
+  --ink-primary: #f2efe8;
+  --ink-secondary: #b4bdc9;
+  --ink-muted: #8a95a6;
+  --accent-teal: #2dd4bf;
+  --accent-teal-soft: rgba(45, 212, 191, 0.14);
+  --accent-vermilion: #f26c4f;
+  --accent-vermilion-chart: #ef5a3c;
+  --accent-vermilion-soft: rgba(242, 108, 79, 0.16);
+  --accent-amber: #fbbf24;
+  --accent-amber-chart: #f59e0b;
+  --accent-amber-soft: rgba(251, 191, 36, 0.14);
+  --accent-slate: #94a3b8;
+  --accent-slate-soft: rgba(148, 163, 184, 0.14);
+  --accent-ghost: #c5b08f;
+  --accent-ghost-soft: rgba(197, 176, 143, 0.13);
+  --accent-ghost-border: rgba(197, 176, 143, 0.28);
+  --chart-grid: #252e3d;
+  --focus-ring: #2dd4bf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "IBM Plex Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+html[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.font-mono-data {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background-color: var(--accent-teal-soft);
+  color: var(--ink-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.surface-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+}
+
+.surface-sunken {
+  background-color: var(--bg-sunken);
+  border: 1px solid var(--border-hairline);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

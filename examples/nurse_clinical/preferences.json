@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "locale": "us",
+  "archetype": "healthcare_clinical",
+  "target_roles": [
+    "ICU Registered Nurse (Day Shift)",
+    "Rapid Response Team Nurse",
+    "Clinical Nurse Educator — Critical Care"
+  ],
+  "schedule_boundaries": {
+    "preferred_pattern": "3x12h",
+    "shift_preference": "Day shift only (07:00-19:30)",
+    "avoid_shifts": ["Permanent night shift", "Rotating day/night"],
+    "max_weekends_per_month": 1,
+    "on_call": "Not preferred"
+  },
+  "location_and_commute": {
+    "work_mode": "On-site",
+    "max_commute_minutes": 30,
+    "target_areas": ["Portland Metro, OR", "Vancouver, WA"],
+    "relocation_open": false
+  },
+  "compensation": {
+    "currency": "USD",
+    "cadence": "hourly",
+    "minimum_rate": 58,
+    "target_rate": 64,
+    "notes": "Require BSN/CCRN differential and union or transparent step scale."
+  },
+  "cv_preferences": {
+    "photo_policy": "discouraged",
+    "paper_size": "Letter",
+    "target_pages": 2,
+    "suppress_links": ["GitHub", "Dribbble", "Behance"]
+  },
+  "application_safety": {
+    "confirm_before_submit": true,
+    "no_captcha_bypass": true
+  }
+}

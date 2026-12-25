@@ -1,0 +1,13 @@
+services:
+  career-tracker:
+    build:
+      context: ..
+      dockerfile: dashboard/Dockerfile
+    container_name: agent-career-kit-dashboard
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:${PORT:-8090}:8090"
+    volumes:
+      - ../private:/data:ro
+    environment:
+      - TZ=${TZ:-UTC}

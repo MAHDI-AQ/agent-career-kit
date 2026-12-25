@@ -1,0 +1,116 @@
+/* Theme: academic-full — Multi-page scholarly & clinical CV layout with clear hierarchy for credentials and publications */
+body {
+  font-family: "Cambria", "Georgia", "Times New Roman", "Noto Naskh Arabic", serif;
+  font-size: 10pt;
+  line-height: 1.46;
+  color: #111827;
+}
+
+.cv-header {
+  padding-bottom: 9pt;
+  margin-bottom: 13pt;
+  border-bottom: 1pt solid #111827;
+}
+
+.cv-name {
+  margin: 0 0 3pt 0;
+  font-size: 19pt;
+  font-weight: 700;
+  color: #000000;
+}
+
+.cv-headline {
+  margin: 0 0 5pt 0;
+  font-size: 10.5pt;
+  color: #374151;
+}
+
+.cv-contact {
+  font-size: 9pt;
+  color: #374151;
+}
+
+.cv-contact a {
+  color: #111827;
+  text-decoration: underline;
+}
+
+.cv-photo {
+  border: 0.75pt solid #9ca3af;
+  border-radius: 0;
+}
+
+.cv-section {
+  margin-bottom: 12pt;
+}
+
+.cv-section-title {
+  margin: 0 0 6pt 0;
+  padding-bottom: 2pt;
+  font-size: 11pt;
+  font-weight: 700;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  color: #000000;
+  border-bottom: 0.75pt solid #6b7280;
+}
+
+.cv-summary {
+  margin: 0;
+  text-align: justify;
+}
+
+.cv-entry {
+  margin-bottom: 8.5pt;
+}
+
+.cv-entry-title {
+  margin: 0;
+  font-size: 10.2pt;
+  font-weight: 700;
+  color: #000000;
+}
+
+.cv-entry-org {
+  font-weight: 400;
+  font-style: italic;
+  color: #1f2937;
+}
+
+.cv-entry-meta {
+  font-size: 9pt;
+  color: #374151;
+}
+
+.cv-entry-sub {
+  margin: 1pt 0 3pt 0;
+  font-size: 9.2pt;
+  color: #374151;
+}
+
+.cv-entry-bullets {
+  margin: 3pt 0 0 0;
+}
+
+.cv-entry-bullets li {
+  margin-bottom: 2.5pt;
+}
+
+.cv-skill-row {
+  margin: 0 0 3.5pt 0;
+}
+
+.cv-skill-label {
+  font-weight: 700;
+  color: #000000;
+}
+
+.cv-inline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-inline-list li {
+  margin-bottom: 3.5pt;
+}

@@ -1,0 +1,120 @@
+/* Theme: classic-executive — Refined serif authority for leadership, finance, healthcare, legal, and operations */
+body {
+  font-family: Georgia, "Cambria", "Times New Roman", "Noto Naskh Arabic", "Amiri", serif;
+  font-size: 10pt;
+  line-height: 1.42;
+  color: #1a202c;
+}
+
+.cv-header {
+  border-bottom: 1.5pt solid #1b365d;
+  padding-bottom: 10pt;
+  margin-bottom: 12pt;
+}
+
+.cv-name {
+  margin: 0 0 3pt 0;
+  font-size: 20pt;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #1b365d;
+}
+
+.cv-headline {
+  margin: 0 0 6pt 0;
+  font-size: 10.5pt;
+  font-style: italic;
+  color: #3d4f69;
+}
+
+.cv-contact {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans Arabic", sans-serif;
+  font-size: 8.8pt;
+  color: #374151;
+}
+
+.cv-contact a {
+  color: #1b365d;
+  text-decoration: none;
+}
+
+.cv-photo {
+  border: 1pt solid #cbd5e1;
+  border-radius: 2pt;
+}
+
+.cv-section {
+  margin-bottom: 11pt;
+}
+
+.cv-section-title {
+  margin: 0 0 6pt 0;
+  padding-bottom: 2.5pt;
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1b365d;
+  border-bottom: 0.75pt solid #94a3b8;
+}
+
+.cv-summary {
+  margin: 0;
+  color: #1f2937;
+}
+
+.cv-entry {
+  margin-bottom: 8pt;
+}
+
+.cv-entry-title {
+  margin: 0;
+  font-size: 10.2pt;
+  font-weight: 700;
+  color: #111827;
+}
+
+.cv-entry-org {
+  font-weight: 400;
+  color: #374151;
+}
+
+.cv-entry-meta {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans Arabic", sans-serif;
+  font-size: 8.6pt;
+  color: #4b5563;
+}
+
+.cv-entry-sub {
+  margin: 1pt 0 3pt 0;
+  font-size: 9pt;
+  font-style: italic;
+  color: #4b5563;
+}
+
+.cv-entry-bullets {
+  margin: 3pt 0 0 0;
+}
+
+.cv-entry-bullets li {
+  margin-bottom: 2.5pt;
+}
+
+.cv-skill-row {
+  margin: 0 0 3pt 0;
+}
+
+.cv-skill-label {
+  font-weight: 700;
+  color: #1b365d;
+}
+
+.cv-inline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-inline-list li {
+  margin-bottom: 2.5pt;
+}

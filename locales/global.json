@@ -1,0 +1,40 @@
+{
+  "locale_id": "global",
+  "label": "Global / Remote / International",
+  "workweek": {
+    "work_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "weekend_days": ["Sat", "Sun"]
+  },
+  "paper_size": "A4",
+  "text_direction": "ltr",
+  "supported_languages": ["en"],
+  "photo_policy": "optional",
+  "photo_guidance": "Match the destination country's norm; omit a photo by default for international remote roles unless requested.",
+  "cv_length_norm": {
+    "early_career_pages": 1,
+    "experienced_pages": 2
+  },
+  "compensation": {
+    "default_currencies": ["USD", "EUR", "GBP"],
+    "display_cadence": "annual_or_monthly",
+    "note": "Always state currency and gross/net cadence explicitly when discussing international roles."
+  },
+  "date_format": "YYYY-MM",
+  "legal_and_portal_fields": {
+    "legal_entity_suffixes": ["Inc.", "LLC", "Ltd.", "GmbH", "SAS", "B.V.", "PLC"],
+    "work_authorization_prompts": [
+      "Countries where you can work without visa sponsorship",
+      "Openness to Employer of Record (EOR) or independent contractor agreements",
+      "Time-zone overlap window"
+    ],
+    "optional_fields": ["notice_period", "languages", "relocation_openness"]
+  },
+  "recommended_boards": [
+    "LinkedIn",
+    "Indeed",
+    "We Work Remotely",
+    "Remote OK",
+    "Otta / Welcome to the Jungle",
+    "Direct Employer ATS (Greenhouse, Lever, Ashby, Workday)"
+  ]
+}

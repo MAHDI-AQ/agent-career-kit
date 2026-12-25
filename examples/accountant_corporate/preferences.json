@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "locale": "mena_ksa",
+  "archetype": "finance_legal_corporate",
+  "target_roles": [
+    "Financial Controller",
+    "Head of Financial Reporting (IFRS)",
+    "Senior Accounting Manager — SAP S/4HANA"
+  ],
+  "schedule_boundaries": {
+    "workweek": "Sun-Thu",
+    "weekend": "Fri-Sat",
+    "work_mode": "Hybrid or On-site in Riyadh",
+    "max_travel_percent": 15,
+    "busy_season_note": "Comfortable with structured quarter-end close; avoiding Big 4 70-hour audit seasons."
+  },
+  "domain_boundaries": {
+    "required_standards": ["IFRS"],
+    "preferred_erp": ["SAP S/4HANA", "Oracle Fusion"],
+    "avoid": ["Pure bookkeeping / AP clerk roles", "Commission-only advisory"]
+  },
+  "compensation": {
+    "currency": "SAR",
+    "cadence": "monthly",
+    "minimum_total_package": 34000,
+    "target_total_package": 42000,
+    "notes": "Monthly total package including basic, housing, and transport allowances, plus annual performance bonus."
+  },
+  "cv_preferences": {
+    "bilingual_cv": true,
+    "languages": ["en", "ar"],
+    "arabic_rtl": true,
+    "paper_size": "A4",
+    "photo_policy": "optional",
+    "include_photo": false,
+    "target_pages": 2,
+    "suppress_links": ["GitHub", "Dribbble", "Behance"]
+  },
+  "application_safety": {
+    "confirm_before_submit": true,
+    "no_captcha_bypass": true
+  }
+}
