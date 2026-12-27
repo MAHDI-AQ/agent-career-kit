@@ -46,6 +46,11 @@ Re-read the live job description on the page against `private/profile.json` and 
 
 ### Step 4 — `FILL_ALL_OPTIONALS`
 Fill **all required AND high-signal optional fields** (contact info, work auth, notice period, salary band, profession-matched links, license numbers if stored, motivation/short-answer prompts):
+- **Slow-Down Dynamic Autocomplete / Search-Input Law (CRITICAL):** Many ATS fields (City, Country, Location, University, Degree, Skills, Languages, Job Title) are **dynamic search-as-you-type comboboxes**. Never just type text and tab away — **slow down, wait for the live suggestion dropdown to appear, click the matching option explicitly with the mouse, and visually verify the selected value/chip stayed locked in the input** before advancing.
+- **Full-Form Top-to-Bottom Audit (Zero Accidental Blanks):** Before clicking **Next** or **Submit** on every page of a multi-step form, scroll slowly from top to bottom and confirm:
+  1. Zero required or meaningful optional fields reverted to blank.
+  2. Every added Experience / Education / Certification card was actually saved into the DOM (not left half-open in a modal).
+  3. The verified CV PDF (or `.docx`) and any supporting documents are still visibly attached.
 - Attach the verified CV PDF (or `.docx` if requested) and any requested supporting documents from the user's vault.
 - Validate every drafted free-text response before pasting into the form:
   ```bash

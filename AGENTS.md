@@ -72,9 +72,12 @@ Maintain a strict boundary between verified facts and generated drafts:
 
 ---
 
-## 5. Application Safety & Ethics
+## 5. Application Safety, Thoroughness & Ethics
 
 - **Confirm before submit (`confirm_before_submit: true` by default):** Always present the tailored resume, cover letter, and form answers for the user's review and wait for explicit approval before submitting any application or sending an external email.
+- **Slow-Down Dynamic Input & Full-Form Audit Law (Zero Blank Fields):**
+  - Never rush through dynamic/search-embedded ATS inputs (City, Country, Location, University, Degree, Skills, Language, Job Title, etc.). After typing into any autocomplete/combobox field, **pause, look at the rendered suggestion list, click the matching option explicitly with the mouse, and verify the selected value/chip actually stuck** before moving on (plain typing without clicking the suggestion often reverts silently to blank).
+  - Before clicking **Next** or **Submit**, scroll through the entire form from top to bottom and verify that **every required AND meaningful optional field** retained its value (zero blank dropdowns, zero unsaved Experience/Education cards, zero dropped Resume/attachment files).
 - **Strict No-CAPTCHA-Bypass Law:** Never solve, click through, wait out, or bypass CAPTCHAs, anti-bot gates, or human-verification challenges. Pause immediately and ask the user to complete the check directly in their browser.
 - **Local-First Privacy:** Store all personal data exclusively inside `private/`. Never copy personal details into tracked files, examples, or documentation.
 
