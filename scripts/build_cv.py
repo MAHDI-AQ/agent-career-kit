@@ -766,6 +766,8 @@ def render_pdf_chrome(html_path: Path, pdf_path: Path, browser: str, timeout: in
             browser,
             "--headless=new",
             "--disable-gpu",
+            "--force-device-scale-factor=1",
+            "--font-render-hinting=none",
             "--no-first-run",
             "--no-default-browser-check",
             "--no-pdf-header-footer",
