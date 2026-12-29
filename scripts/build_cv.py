@@ -219,7 +219,12 @@ def merge_cv_data(
         or ""
     ).strip()
 
-    experience = list(profile.get("experience") or [])
+    experience = list(
+        profile.get("experience")
+        or profile.get("experiences")
+        or profile.get("work_history")
+        or []
+    )
     selected_ids = tailor_cfg.get("selected_experience_ids") or track_cfg.get("selected_experience_ids")
     if isinstance(selected_ids, list) and selected_ids:
         sel_set = {str(x) for x in selected_ids}
@@ -233,15 +238,33 @@ def merge_cv_data(
         if not isinstance(entry, dict):
             continue
         item = dict(entry)
+        if not item.get("organization"):
+            item["organization"] = item.get("employer") or item.get("company") or ""
+        if not item.get("bullets") and item.get("highlights"):
+            item["bullets"] = item["highlights"]
         eid = str(item.get("id") or "")
         if eid and eid in custom_bullets and isinstance(custom_bullets[eid], list):
             item["bullets"] = custom_bullets[eid]
         normalized_exp.append(item)
 
-    skills = tailor_cfg.get("skills") or track_cfg.get("skills") or profile.get("skills") or []
+    skills = (
+        tailor_cfg.get("skills")
+        or track_cfg.get("skills")
+        or profile.get("skills")
+        or profile.get("technical_skills")
+        or profile.get("clinical_skills")
+        or profile.get("core_skills")
+        or []
+    )
     licenses = profile.get("licenses") or profile.get("certifications") or profile.get("credentials") or []
     education = profile.get("education") or []
-    projects = tailor_cfg.get("projects") or track_cfg.get("projects") or profile.get("projects") or []
+    projects = (
+        tailor_cfg.get("projects")
+        or track_cfg.get("projects")
+        or profile.get("projects")
+        or profile.get("selected_projects")
+        or []
+    )
     publications = profile.get("publications") or []
     languages = profile.get("languages") or []
     awards = profile.get("awards") or profile.get("affiliations") or []
@@ -295,11 +318,11 @@ def _esc(val: Any) -> str:
 def _format_dates(entry: dict[str, Any]) -> str:
     start = str(entry.get("start") or entry.get("start_date") or "").strip()
     end = str(entry.get("end") or entry.get("end_date") or "").strip()
-    dates = str(entry.get("dates") or entry.get("date") or "").strip()
+    dates = str(entry.get("dates") or entry.get("date") or entry.get("graduation_year") or "").strip()
     if dates:
         return dates
     if start and end:
-        return f"{start} – {end}"
+        return f"{start} - {end}"
     return start or end
 
 
